@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /samruddhi/admin/
 Sitemap: https://shilsons.github.io/samruddhi/sitemap-index.xml
